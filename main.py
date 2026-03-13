@@ -8,11 +8,9 @@ app = FastAPI()
 
 Base.metadata.create_all(bind=engine)
 
-
 @app.get("/")
 def home():
     return {"message": "Banking API is running"}
-
 
 # include routers
 app.include_router(account_router)

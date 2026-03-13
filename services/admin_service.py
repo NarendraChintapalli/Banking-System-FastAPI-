@@ -6,7 +6,6 @@ def admin_login(username: str, password: str):
         return False
     return True
   
-  
 from models.account_model import Account
 def get_all_accounts(db):
     accounts = db.query(Account).all()
@@ -16,7 +15,6 @@ from sqlalchemy import func
 def get_total_balance(db):
     total = db.query(func.sum(Account.balance)).scalar()
     return total or 0
-  
   
 def delete_account(db, account_number: str):
     account = db.query(Account).filter(Account.account_number == account_number).first()

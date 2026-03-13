@@ -2,7 +2,6 @@ from pydantic import BaseModel
 from datetime import datetime
 from typing import List
 
-
 class DepositRequest(BaseModel):
     account_number: str
     pin: str
@@ -12,7 +11,6 @@ class WithdrawRequest(BaseModel):
     account_number: str
     pin: str
     amount: float
-    
 
 class TransactionItem(BaseModel):
     type: str
